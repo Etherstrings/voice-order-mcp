@@ -1,0 +1,10 @@
+{
+  "symbol": "SPY",
+  "strategy": "bull_call",
+  "expiry": "2026-12-30",
+  "series": "weekly",
+  "long_strike": 600,
+  "short_strike": 605,
+  "quantity": 1,
+  "limit": "1.20"
+}

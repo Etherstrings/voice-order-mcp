@@ -1,0 +1,17 @@
+[project]
+name = "voice-order-mcp"
+version = "0.1.0"
+description = "Local order drafts for thinkorswim and IBKR TWS. Human review and transmission."
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["mcp>=1.14,<2", "ib_async>=3.1,<4", "pydantic>=2.11,<3", "tzdata>=2025.1"]
+
+[project.scripts]
+voice-order-mcp = "voice_order_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.9"]
