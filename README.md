@@ -9,6 +9,8 @@
 | `schwab_draft` | 生成订单文本，macOS 可粘进 thinkorswim | 订单输入，点「确认并发送」之前 |
 | `ibkr_draft` | 通过本机 TWS API 创建限价单，固定 `transmit=False` | 等你在 TWS 里检查和传送 |
 
+[我为什么这么做，盈透的三条接入路径有什么区别？](docs/notes.md)
+
 ## 先跑一遍，不用登录券商
 
 装好 [uv](https://docs.astral.sh/uv/) 后打开终端。示例用固定日期和虚构价格，仅演示格式，不代表行情或持仓。
