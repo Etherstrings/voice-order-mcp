@@ -4,6 +4,10 @@
 
 给嘉信 thinkorswim 和盈透 TWS 写的两个本地 MCP 工具。免费，MIT 协议。语音转文字用你平时聊天的客户端，模型把你说的内容整理成参数，工具只接收结构化订单。这里没有录音上传、选股或自动发送功能。
 
+[看免费版原声演示 · B 站](https://www.bilibili.com/video/BV1Lt26zuEWj/) · [直接试跑本地示例](#先跑一遍不用登录券商)
+
+视频演示免费版如何生成券商草稿。只想复现视频，按下面的示例试跑即可，不用购买。若要对照两份草稿查漏腿或张数差异，见[配置和逐腿核对](#配置和逐腿核对)。
+
 | 工具 | 在电脑上做什么 | 停在哪里 |
 | --- | --- | --- |
 | `schwab_draft` | 生成订单文本，macOS 可粘进 thinkorswim | 订单输入，点「确认并发送」之前 |
@@ -17,6 +21,8 @@
 
 - **[美股填单助手 Pro · 网页版 US$49 买断](https://www.patreon.com/Etherstrings/posts/mei-gu-tian-dan-179832288)**　下载后解压，双击 `START.html`。含中英文配置向导、安装自检、五个示例、离线核对页和两个可选的本地 MCP 核对工具。可检查你提供的两份草稿，支持嘉信与盈透预览格式。独立核对页只需浏览器，核对 MCP 需 Node.js 18+。安装自检首次需联网另取免费项目及 uv。Mac 已实测，Windows 已测配置生成，未实机验证启动脚本。
 - **[预约一对一安装验收 · US$149 含 Pro](mailto:wetherstrings@gmail.com?subject=Voice%20Order%20Pro%20%7C%20US%24149%20setup%20inquiry&body=OS%3A%20%0AMCP%20client%3A%20%0APreview%20format%3A%20%0ATime%20zone%3A%20)**　先发操作系统、AI 客户端、要试的预览格式和方便的时区，确认兼容性和时间后再约。无需先买 $49 版。一起在你的电脑上验证工具能被发现、演示预览能生成、故意填错的一条腿能被找出。邮箱为 wetherstrings@gmail.com，请勿发送账户信息、截图或密码。
+
+The [free walkthrough](https://www.bilibili.com/video/BV1Lt26zuEWj/) is in Mandarin. Run [the local demo](examples/demo.py) to preview sample drafts without a brokerage login. The optional Pro checker compares two drafts you supply.
 
 [**English · $49 download**](https://www.patreon.com/Etherstrings/posts/mei-gu-tian-dan-179832288) · [**$149 guided setup, software included**](mailto:wetherstrings@gmail.com?subject=Voice%20Order%20Pro%20-%20guided%20setup). We’ll verify local tool discovery, a sample preview and a deliberately mismatched leg together. Send only your OS, MCP client, desired preview format and time zone. No separate download purchase is needed for guided setup.
 
